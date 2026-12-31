@@ -1,6 +1,10 @@
-# 💫 About Me:
-👋 Hi, I'm Darshik Bambhroliya<br>🛡️ Entry-Level SOC Analyst | 🔍 Threat Detection Enthusiast | 🏆 Top 5% Globally on TryHackMe<br><br>📍 Surat, Gujarat, India<br><br>Welcome to my cybersecurity portfolio! I am a motivated and certified SOC Analyst with hands-on internship experience and a passion for defending networks. I love building home labs, hunting threats, and continuously upskilling. I earned 5 certifications in 6 months while completing my degree and internship.
+# 👋 Hi, I'm Darshik Bambhroliya
 
+💻 **Full Stack Developer** | 🤖 **AI Engineering Enthusiast** | 🚀 **Building AI-Powered Applications**
+
+📍 Surat, Gujarat, India
+
+Welcome to my developer portfolio! I'm a passionate Full Stack Developer with hands-on experience building and deploying web applications using modern technologies. I enjoy turning ideas into real-world products, developing scalable applications, and exploring the potential of Generative AI. I'm continuously learning, experimenting with new technologies, and building projects that solve practical problems.
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/darshit-bambhroliya-13b518345/) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/https://x.com/Darshik8677) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:darshikbambhroliya@gmail.com) 
