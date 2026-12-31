@@ -80,11 +80,11 @@ Welcome to my developer portfolio! I'm a passionate Full Stack Developer with ha
 
 ## 📊 GitHub Statistics
 
-![](https://github-readme-stats.shion.dev/api?username=darshikbambhroliya-create&theme=dark&hide_border=false&include_all_commits=true&count_private=false)
+![](https://github-readme-stats.shion.dev/api?username=darshikbambhroliya-create&theme=dark&hide_border=true&include_all_commits=true&count_private=false)
 
-![](https://streak-stats.demolab.com/?user=darshikbambhroliya-create&theme=dark&hide_border=false)
+![](https://streak-stats.demolab.com/?user=darshikbambhroliya-create&theme=dark&hide_border=true)
 
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=darshikbambhroliya-create&theme=dark&hide_border=false&layout=compact)
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=darshikbambhroliya-create&theme=dark&hide_border=true&layout=compact&langs_count=6&hide=cpp,c)
 
 ---
 
