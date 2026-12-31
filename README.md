@@ -14,13 +14,8 @@ Welcome to my developer portfolio! I'm a passionate Full Stack Developer with ha
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=darshikbambhroliya-create&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=darshikbambhroliya-create&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=darshikbambhroliya-create&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=darshikbambhroliya-create&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compactq)
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=darshikbambhroliya-create&theme=radical&no-frame=false&no-bg=false&margin-w=4)
-
-
----
 [![](https://komarev.com/ghpvc/?username=darshikbambhroliya-create&icon=6&color=1)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
